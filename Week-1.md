@@ -225,7 +225,7 @@ Como podemos ver na Figura 1, nos blocos Delay 16, Complex Conjugate, Multiply, 
 
 ### 5.2 Obter a Figura 2 do artigo: $N_{win} = 48$
 
-![[Figura 2 do artigo reproduzida com N_win = 48](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/fig2_nwin48.png?raw=true)][fig-nwin48]
+![[Figura 2 do artigo reproduzida com N_win = 48](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Fig2_Nwin48.png?raw=true)][fig-nwin48]
 
 Observa-se o patamar de $c \approx 1$ durante a STS (cerca de 8 µs), uma subida gradual no início (efeito da janela) e $c \approx 0{,}05$–$0{,}2$ fora do patamar, abaixo do limiar de 0,56.
 
@@ -235,11 +235,11 @@ Observa-se o patamar de $c \approx 1$ durante a STS (cerca de 8 µs), uma subida
 
 | $N_{win} = 8$ | $N_{win} = 16$ | $N_{win} = 32$ |
 |:-:|:-:|:-:|
-| ![[N_win = 8](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_08.png?raw=true)][fig-nwin08] | ![[N_win = 16](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_16.png?raw=true)][fig-nwin16] | ![[N_win = 32](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_32.png?raw=true)][fig-nwin32] |
+| ![[N_win = 8](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin08.png?raw=true)][fig-nwin08] | ![[N_win = 16](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin16.png?raw=true)][fig-nwin16] | ![[N_win = 32](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin32.png?raw=true)][fig-nwin32] |
 
 | $N_{win} = 64$ | $N_{win} = 96$ |
 |:-:|:-:|
-| ![[N_win = 64](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_64.png?raw=true)][fig-nwin64] | ![[N_win = 96](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_96.png?raw=true)][fig-nwin96] |
+| ![[N_win = 64](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin64.png?raw=true)][fig-nwin64] | ![[N_win = 96](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin96.png?raw=true)][fig-nwin96] |
 
 Observações lidas nos gráficos:
 
@@ -254,7 +254,7 @@ Com uma janela pequena a resposta é mais rápida, mas também mais ruidosa; com
 
 O código original não usa uma janela fixa de 64 para a potência: em `wifi_phy_hier.grc` o Moving Average da potência tem comprimento `window_size + 16`, que dá 64 com `window_size = 48`. Esta experiência reproduz esse valor manualmente (autocorrelação 48, potência 64).
 
-![[N_win = 48 (autocorrelação) e 64 (potência)](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_48_64.png?raw=true)][fig-nwin48-64]
+![[N_win = 48 (autocorrelação) e 64 (potência)](https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin48_64.png?raw=true)][fig-nwin48-64]
 
 O patamar fica em $c \approx 0{,}73$, próximo de $48/64 = 0{,}75$: com um sinal periódico, a soma da autocorrelação vale $48 \cdot P$ e a da potência $64 \cdot P$. O patamar fica abaixo de 1 por construção, e não por perda de sinal. Uma explicação possível para o $+16$ é que a janela da potência cobre as $48 + 16$ amostras envolvidas no cálculo da autocorrelação. O limiar do código (560m) está abaixo de 0,75 e acima do ruído ($c \approx 0{,}08$ fora do patamar), pelo que é coerente com este valor.
 
@@ -288,9 +288,9 @@ Os valores derivados não foram confrontados com a norma IEEE 802.11. Como próx
 |---|---|---|
 | `wifi_loopback_copy.grc`, `week_01_autocorr.grc` | 5.1 | [`[week01/flowgraphs/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/flowgraphs)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/flowgraphs) |
 | `week01_signal.bin` | 1, 5.1 e 5.3 | no `.gitignore` |
-| `fig2_nwin48.png` | 5.2 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
-| `nwin_08` … `nwin_96` | 5.3 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
-| `nwin_48_64.png` | 5.4 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
+| `Fig2_Nwin48.png` | 5.2 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
+| `Nwin08.png` … `Nwin96.png` | 5.3 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
+| `Nwin48_64.png` | 5.4 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
 | `blocos_deteccao.png` | 4.2 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
 | `autocorr_flowgraph.png` | 5.1 | [`[week01/figures/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/figures) |
 | `tags_criadas.txt`, `tags_lidas.txt` | 3.6 | [`[week01/notes/](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/notes)`](https://github.com/luisacostaa/SDRProject_T01G01/tree/main/week01/notes) |
@@ -300,10 +300,10 @@ Os valores derivados não foram confrontados com a norma IEEE 802.11. Como próx
 
 [fig-deteccao]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/blocos_deteccao.png?raw=true
 [fig-autocorr]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/autocorr_flowgraph.png?raw=true
-[fig-nwin48]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/fig2_nwin48.png?raw=true
-[fig-nwin08]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_08.png?raw=true
-[fig-nwin16]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_16.png?raw=true
-[fig-nwin32]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_32.png?raw=true
-[fig-nwin64]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_64.png?raw=true
-[fig-nwin96]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_96.png?raw=true
-[fig-nwin48-64]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/nwin_48_64.png?raw=true
+[fig-nwin48]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Fig2_Nwin48.png?raw=true
+[fig-nwin08]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin08.png?raw=true
+[fig-nwin16]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin16.png?raw=true
+[fig-nwin32]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin32.png?raw=true
+[fig-nwin64]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin64.png?raw=true
+[fig-nwin96]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin96.png?raw=true
+[fig-nwin48-64]: https://github.com/luisacostaa/SDRProject_T01G01/blob/main/week01/figures/Nwin48_64.png?raw=true
