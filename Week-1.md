@@ -272,11 +272,11 @@ Os valores derivados não foram confrontados com a norma IEEE 802.11. Como próx
 
 [1] B. Bloessl, M. Segata, C. Sommer, F. Dressler, "An IEEE 802.11a/g/p OFDM Receiver for GNU Radio", SRIF'13, 2013.
 
-[2] GNU Radio Wiki, "Stream Tags", <https://wiki.gnuradio.org/index.php/Stream_Tags> (acedido em 24/10/2026).
+[2] GNU Radio Wiki, "Stream Tags", <https://wiki.gnuradio.org/index.php/Stream_Tags>.
 
-[3] GNU Radio Wiki, "Message Passing", <https://wiki.gnuradio.org/index.php/Message_Passing> (acedido em 24/10/2026).
+[3] GNU Radio Wiki, "Message Passing", <https://wiki.gnuradio.org/index.php/Message_Passing>.
 
-[4] GNU Radio Wiki, "VOLK", <https://wiki.gnuradio.org/index.php/Volk> (acedido em 24/10/2026).
+[4] GNU Radio Wiki, "VOLK", <https://wiki.gnuradio.org/index.php/Volk>.
 
 [5] B. Bloessl, gr-ieee802-11, <https://github.com/bastibl/gr-ieee802-11>, commit `ad0598e`.
 
