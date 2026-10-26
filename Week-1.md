@@ -308,26 +308,19 @@ Os valores derivados não foram confrontados com a norma IEEE 802.11. Como próx
 [fig-nwin96]: https://raw.githubusercontent.com/up202304464/SDRProject_T01G01/main/week01/figures/Nwin96.png
 [fig-nwin48-64]: https://raw.githubusercontent.com/up202304464/SDRProject_T01G01/main/week01/figures/Nwin48_64.png
 
-Declaração de uso de IA
+## Declaração de uso de IA
 
 Em cumprimento das guidelines da cadeira, declara-se o uso de IA na elaboração desta página.
 
-Ferramenta: Claude (Anthropic), modelo Claude Sonnet 5.5, através da aplicação web, entre 19 e 26/10/2026.
+**Ferramenta**: Claude (Anthropic), modelo Claude Sonnet 5.5, através da aplicação web, entre 19 e 26/10/2026.
 
-<html>
-<body>
-<!--StartFragment-->
-Tipo de uso | Como foi usado
--- | --
-Brainstorming | Planeamento da semana e da estrutura da wiki; perguntas teóricas para orientar a pesquisa e a exploração (parâmetros OFDM, autocorrelação, efeito de $N_{win}$); sugestões de experiências adicionais
-Melhoria de texto | Revisão do rascunho: deteção de citações desfasadas, gralhas e erros de numeração; correção de uma frase imprecisa e acertos de pontuação
-Discussões | Discussão dos resultados das experiências com perguntas orientadoras (ruído fora do patamar, largura do patamar, janelas 48/64)
-Código e comandos | Ajuda com comandos e na resolução de problemas do GNU Radio; conversão do Word para Markdown (tabelas, equações em LaTeX, ligações às imagens) e instruções para publicar na Wiki do GitHub
-Pesquisa bibliográfica | Apoio na localização de um artigo de referência através do IEEE Xplore
-
-<!--EndFragment-->
-</body>
-</html>
+| Tipo de uso | Como foi usado |
+|---|---|
+| Brainstorming | Planeamento da semana e da estrutura da wiki; perguntas teóricas para orientar a pesquisa e a exploração (parâmetros OFDM, autocorrelação, efeito de N_win); sugestões de experiências adicionais |
+| Melhoria de texto | Revisão do rascunho: deteção de citações desfasadas, gralhas e erros de numeração; correção de uma frase imprecisa e acertos de pontuação |
+| Discussões | Discussão dos resultados das experiências com perguntas orientadoras (ruído fora do patamar, largura do patamar, janelas 48/64) |
+| Código e comandos | Ajuda com comandos e na resolução de problemas do GNU Radio; conversão do Word para Markdown (tabelas, equações em LaTeX, ligações às imagens) e instruções para publicar na Wiki do GitHub |
+| Pesquisa bibliográfica | Apoio na localização de um artigo de referência através do IEEE Xplore |
 
 <p dir="ltr">A pesquisa das fontes, a análise do código, a execução dos flowgraphs e as experiências foram realizadas pelo grupo, com o apoio da IA descrito acima. Todo o conteúdo gerado ou sugerido pela IA foi revisto e validado pelo grupo, que é responsável pelo rigor do que está nesta página.</p><!--EndFragment-->
 </body>
