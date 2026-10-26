@@ -3,28 +3,6 @@
 <!--StartFragment--><html><head></head><body><h1>Projeto SDR – Semana 1</h1>
 <p><strong>Sistema OFDM 802.11a</strong> · Grupo T01G01 – Comunicações Digitais</p>
 <hr>
-<h2>1. Ambiente e objetivos</h2>
-<ul>
-<li>Pesquisar os parâmetros do sistema OFDM 802.11a e perceber porque existem subportadoras não utilizadas.</li>
-<li>Ler e compreender a secção 2.1 do artigo.</li>
-<li>Explorar a secção 2.2 do artigo, identificando os blocos que calculam a autocorrelação e a potência, obter o gráfico apresentado na Figura 2 do artigo e explorar o efeito da variável $N_{win}$.</li>
-</ul>
-
-Recurso | Detalhe
--- | --
-GNU Radio | 3.10.9.2 (gnuradio-config-info --version)
-Código de referência | https://github.com/bastibl/gr-ieee802-11/tree/maint-3.10/examples, commit ad0598e4a874f4b8e1f391a1e0323e80df2b34ff (usado só para consulta, não foi alterado) [5]
-Sinal utilizado nas experiências | week01_signal.bin: 12 481 536 bytes = 1 560 192 amostras complexas (≈ 78 ms a 20 Msps), gerado em simulação (loopback)
-
-
-&lt;!-- Imagens: se algum nome de ficheiro em week01/figures/ for diferente, corrige só aqui. --&gt;
-</body></html><!--EndFragment-->
-</body>
-</html># Projeto SDR – Semana 1
-
-**Sistema OFDM 802.11a** · Grupo T01G01 – Comunicações Digitais
-
----
 
 ## 1. Ambiente e objetivos
 
