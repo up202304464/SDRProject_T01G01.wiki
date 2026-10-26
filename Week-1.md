@@ -69,7 +69,7 @@ As subportadoras não usadas são de dois tipos. As **bandas de guarda**, as pos
 
 ### 3.1 Estrutura geral
 
-O receptor divide-se em duas partes funcionais: a deteção de tramas (metade superior do flowgraph da Figura 1) e a descodificação de tramas (metade inferior) [1].
+O receptor divide-se em duas partes funcionais: a deteção de frames (metade superior do flowgraph da Figura 1) e a descodificação de frames (metade inferior) [1].
 
 ### 3.2 Stream tags
 
@@ -235,7 +235,7 @@ O patamar fica em $c \approx 0{,}73$, próximo de $48/64 = 0{,}75$: com um sinal
 
 ## 6. Conclusões
 
-Nesta semana estudou-se o sistema OFDM do 802.11a e a deteção de tramas do receptor do artigo [1]. A 20 Msps e com uma FFT de 64 pontos, as subportadoras estão separadas por 312,5 kHz. Das 64 posições, 52 transportam sinal (48 de dados e 4 pilotos) e 12 ficam vazias (guardas e DC). Cada símbolo dura 4 µs, dos quais 0,8 µs são prefixo cíclico, e o preâmbulo dura 16 µs.
+Nesta semana estudou-se o sistema OFDM do 802.11a e a deteção de frames do receptor do artigo [1]. A 20 Msps e com uma FFT de 64 pontos, as subportadoras estão separadas por 312,5 kHz. Das 64 posições, 52 transportam sinal (48 de dados e 4 pilotos) e 12 ficam vazias (guardas e DC). Cada símbolo dura 4 µs, dos quais 0,8 µs são prefixo cíclico, e o preâmbulo dura 16 µs.
 
 Percebeu-se a diferença entre *stream tags* e mensagens e confirmou-se no código onde são criadas e lidas as tags do receptor. A execução do `volk_profile` mostrou que a VOLK escolhe a implementação mais rápida para o processador.
 
