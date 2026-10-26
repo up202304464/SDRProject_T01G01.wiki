@@ -2,7 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Projeto SDR – Semana 1</h1>
 <p><strong>Sistema OFDM 802.11a</strong> · Grupo T01G01 – Comunicações Digitais</p>
-<p><strong>Índice:</strong> <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#1-ambiente-e-objetivos">1. Ambiente e objetivos</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#2-par%C3%A2metros-do-sistema-80211a">2. Parâmetros 802.11a</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#3-sec%C3%A7%C3%A3o-21-do-artigo">3. Secção 2.1 do artigo</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#4-sec%C3%A7%C3%A3o-22-dete%C3%A7%C3%A3o-das-frames">4. Secção 2.2: deteção das frames</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#5-experi%C3%AAncias">5. Experiências</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#6-conclus%C3%B5es">6. Conclusões</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#7-refer%C3%AAncias">7. Referências</a> · <a href="https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#anexo">Anexo</a></p>
 <hr>
 <h2>1. Ambiente e objetivos</h2>
 <ul>
@@ -24,8 +23,6 @@ Sinal utilizado nas experiências | week01_signal.bin: 12 481 536 bytes = 1 560 
 </html># Projeto SDR – Semana 1
 
 **Sistema OFDM 802.11a** · Grupo T01G01 – Comunicações Digitais
-
-**Índice:** [[1. Ambiente e objetivos](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#1-ambiente-e-objetivos)](#1-ambiente-e-objetivos) · [[2. Parâmetros 802.11a](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#2-par%C3%A2metros-do-sistema-80211a)](#2-parâmetros-do-sistema-80211a) · [[3. Secção 2.1 do artigo](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#3-sec%C3%A7%C3%A3o-21-do-artigo)](#3-secção-21-do-artigo) · [[4. Secção 2.2: deteção das frames](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#4-sec%C3%A7%C3%A3o-22-dete%C3%A7%C3%A3o-das-frames)](#4-secção-22-deteção-das-frames) · [[5. Experiências](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#5-experi%C3%AAncias)](#5-experiências) · [[6. Conclusões](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#6-conclus%C3%B5es)](#6-conclusões) · [[7. Referências](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#7-refer%C3%AAncias)](#7-referências) · [[Anexo](https://claude.ai/chat/7d6c039b-bb4a-471b-8b61-3f4e714786c4#anexo)](#anexo)
 
 ---
 
