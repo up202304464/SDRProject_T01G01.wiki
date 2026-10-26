@@ -316,7 +316,7 @@ Ferramenta: Claude (Anthropic), modelo Claude Sonnet 5.5, através da aplicaçã
 
 <html>
 <body>
-<!--StartFragment--><div dir="ltr">
+<!--StartFragment-->
 Tipo de uso | Como foi usado
 -- | --
 Brainstorming | Planeamento da semana e da estrutura da wiki; perguntas teóricas para orientar a pesquisa e a exploração (parâmetros OFDM, autocorrelação, efeito de $N_{win}$); sugestões de experiências adicionais
@@ -325,7 +325,9 @@ Discussões | Discussão dos resultados das experiências com perguntas orientad
 Código e comandos | Ajuda com comandos e na resolução de problemas do GNU Radio; conversão do Word para Markdown (tabelas, equações em LaTeX, ligações às imagens) e instruções para publicar na Wiki do GitHub
 Pesquisa bibliográfica | Apoio na localização de um artigo de referência através do IEEE Xplore
 
-</div>
+<!--EndFragment-->
+</body>
+</html>
 
 <p dir="ltr">A pesquisa das fontes, a análise do código, a execução dos flowgraphs e as experiências foram realizadas pelo grupo, com o apoio da IA descrito acima. Todo o conteúdo gerado ou sugerido pela IA foi revisto e validado pelo grupo, que é responsável pelo rigor do que está nesta página.</p><!--EndFragment-->
 </body>
